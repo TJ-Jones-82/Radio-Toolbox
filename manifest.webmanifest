@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Radio Toolbox",
+  "short_name": "Radio Toolbox",
+  "description": "Offline radio controls, operating tips, programming, and manuals.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ec",
+  "theme_color": "#191f1b",
+  "icons": [
+    {"src": "icons/radio-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/radio-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

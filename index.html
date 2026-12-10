@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171d19">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/radio-180.png">
+  <link rel="icon" href="icons/radio-192.png">
+  <title>Radio Toolbox</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="radios.js"></script>
+  <script defer src="offline.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="sidebar">
+    <a class="identity" href="#overview"><span class="logo" aria-hidden="true">◉</span><span>Radio Toolbox<small>FIELD REFERENCE</small></span></a>
+    <nav aria-label="Radio pages" id="navigation"></nav>
+    <div class="offline"><span></span><div>Offline storage<small data-offline-status>Checking availability…</small></div></div>
+  </aside>
+  <div class="workspace">
+    <header><span>FIELD DESK <b>/</b> <span id="breadcrumb">Overview</span></span><a href="#field-kit">Field checklist <span aria-hidden="true">↗</span></a></header>
+    <main id="main" tabindex="-1"></main>
+    <footer>RADIO TOOLBOX <span>OFFLINE FIELD REFERENCE</span></footer>
+  </div>
+</body>
+</html>
